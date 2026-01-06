@@ -1,0 +1,72 @@
+{
+  "timestamp": "2026-01-04T10:26:15.177712",
+  "task_name": "game_2048",
+  "num_episodes": 1,
+  "config": {
+    "model_name": "Qwen/Qwen3-VL-2B-Thinking",
+    "start_url": "https://play2048.co",
+    "max_steps": 5,
+    "scoring_task": true
+  },
+  "episodes": [
+    {
+      "episode": 1,
+      "steps": 5,
+      "actions": [
+        {
+          "action": "left_click",
+          "coordinate": [
+            867,
+            29
+          ],
+          "description": "The screen displays a 2048 game interface with a 'PLAY TUTORIAL' pop-up window that has an X button in its upper-right corner. Closing this pop-up will reveal the underlying game board so we can proceed with gameplay. This action aligns with the instruction to exit the tutorial popup so we can view the score behind it."
+        },
+        {
+          "action": "left_click",
+          "coordinate": [
+            867,
+            29
+          ],
+          "description": "The screen displays a 2048 game interface with a 'PLAY TUTORIAL' pop-up window that has an X button in its upper-right corner. Closing this pop-up will reveal the underlying game board so we can proceed with gameplay. This action aligns with the instruction to exit the tutorial popup so we can view the score behind it."
+        },
+        {
+          "action": "click",
+          "coordinate": [
+            925,
+            55
+          ]
+        },
+        {
+          "action": "click",
+          "coordinate": [
+            745,
+            255
+          ],
+          "description": "The screen shows a 2048-style game interface with numbered tiles arranged in a grid layout. A 'PLAY TUTORIAL' pop-up is present at the top, indicating the game is ready for gameplay. Clicking on the central tile labeled '2' will allow the player to begin manipulating the tiles according to the rules of the game."
+        },
+        {
+          "action": "click",
+          "coordinate": [
+            925,
+            55
+          ],
+          "description": "The screen shows a 2048-style game interface with numbered tiles arranged in a grid layout. A 'PLAY TUTORIAL' pop-up is present at the top, indicating the game is ready for gameplay. Clicking on the central tile labeled '2' will allow the player to begin manipulating the tiles according to the rules of the game."
+        }
+      ],
+      "score": 0,
+      "success": false
+    }
+  ],
+  "summary": {
+    "win_rate": 0.0,
+    "successes": 0,
+    "failures": 1,
+    "mean_steps": 5.0,
+    "mean_score": 0.0,
+    "max_score": 0,
+    "min_score": 0,
+    "all_scores": [
+      0
+    ]
+  }
+}

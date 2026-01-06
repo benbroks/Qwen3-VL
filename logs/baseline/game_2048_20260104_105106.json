@@ -1,0 +1,112 @@
+{
+  "timestamp": "2026-01-04T10:45:20.685855",
+  "task_name": "game_2048",
+  "num_episodes": 1,
+  "config": {
+    "model_name": "Qwen/Qwen3-VL-2B-Thinking",
+    "start_url": "https://play2048.co",
+    "max_steps": 10,
+    "scoring_task": true
+  },
+  "episodes": [
+    {
+      "episode": 1,
+      "steps": 10,
+      "actions": [
+        {
+          "action": "key",
+          "keys": [
+            "ArrowUp"
+          ],
+          "description": "Moving the tiles upward to create space for combining smaller tiles"
+        },
+        {
+          "action": "left_click",
+          "coordinate": [
+            796,
+            490
+          ],
+          "description": "Clicking on the highlighted cell containing the number 4 to initiate a move or rotation sequence required for advancing the puzzle solution."
+        },
+        {
+          "action": "left_click",
+          "coordinate": [
+            865,
+            500
+          ],
+          "description": "Clicking on the lower-right corner area of the puzzle board to attempt to rotate or reposition tiles, possibly to create necessary spacing for completing the puzzle layout."
+        },
+        {
+          "action": "left_click",
+          "coordinate": [
+            865,
+            500
+          ],
+          "description": "Clicking on the lower-right corner area of the puzzle board to attempt to rotate or reposition tiles, potentially creating necessary spacing for completing the puzzle layout."
+        },
+        {
+          "action": "left_click",
+          "coordinate": [
+            865,
+            500
+          ],
+          "description": "Clicking on the lower-right corner area of the puzzle board to attempt rotating or repositioning tiles, continuing the effort to form combinations needed for solving the puzzle."
+        },
+        {
+          "action": "left_click",
+          "coordinate": [
+            865,
+            500
+          ],
+          "description": "Clicking on the lower-right corner area of the puzzle board to attempt rotating or repositioning tiles, continuing the effort to form combinations needed for solving the puzzle layout."
+        },
+        {
+          "action": "left_click",
+          "coordinate": [
+            450,
+            450
+          ],
+          "description": "Clicking on the central empty space of the puzzle grid to start rearranging tiles and progressing toward combining smaller numbers into larger ones, such as forming 8s and ultimately reaching the goal configuration."
+        },
+        {
+          "action": "left_click",
+          "coordinate": [
+            795,
+            490
+          ],
+          "description": "Clicking on the bottom-center empty space of the puzzle grid to initiate further rearrangement of tiles, aiming to bring together nearby numbers for easier formation of required patterns like 8s."
+        },
+        {
+          "action": "left_click",
+          "coordinate": [
+            795,
+            490
+          ],
+          "description": "Clicking on the center of the square immediately beneath the upper-right '4' tile to begin shifting tiles toward forming potential groupings for advancing toward solution goals"
+        },
+        {
+          "action": "left_click",
+          "coordinate": [
+            865,
+            500
+          ],
+          "description": "Clicking on the lower-right corner area of the puzzle board to attempt rotating or repositioning tiles, continuing the effort to form combinations needed for solving the puzzle layout."
+        }
+      ],
+      "score": 0,
+      "success": false
+    }
+  ],
+  "summary": {
+    "win_rate": 0.0,
+    "successes": 0,
+    "failures": 1,
+    "mean_steps": 10.0,
+    "mean_score": 0.0,
+    "max_score": 0,
+    "min_score": 0,
+    "all_scores": [
+      0
+    ]
+  }
+}

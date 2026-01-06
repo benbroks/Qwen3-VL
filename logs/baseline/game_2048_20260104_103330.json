@@ -1,0 +1,95 @@
+{
+  "timestamp": "2026-01-04T10:29:49.577906",
+  "task_name": "game_2048",
+  "num_episodes": 1,
+  "config": {
+    "model_name": "Qwen/Qwen3-VL-2B-Thinking",
+    "start_url": "https://play2048.co",
+    "max_steps": 8,
+    "scoring_task": true
+  },
+  "episodes": [
+    {
+      "episode": 1,
+      "steps": 8,
+      "actions": [
+        {
+          "action": "left_click",
+          "coordinate": [
+            869,
+            27
+          ],
+          "description": "The screen displays a 2048 game interface with a tutorial popup overlay. The popup has a title 'WELCOME TO 2048!' and includes a 'Play Tutorial' button alongside an X close icon. Closing this popup will reveal the underlying game board for gameplay. Note that the actual game area appears below the popup but requires dismissal of the overlay to proceed with normal gameplay mechanics."
+        },
+        {
+          "action": "left_click",
+          "coordinate": [
+            750,
+            72
+          ]
+        },
+        {
+          "action": "left_click",
+          "coordinate": [
+            920,
+            72
+          ],
+          "description": "The screen shows a 2048 game interface with a tutorial popup displaying 'WELCOME TO 2048!' and instructions to use arrow keys to move tiles. The popup also features a 'X' close button in the top-right corner. Dismissing this popup will allow access to the main game board for gameplay."
+        },
+        {
+          "action": "left_click",
+          "coordinate": [
+            920,
+            72
+          ],
+          "description": "The screen shows a 2048 game interface with a tutorial popup displaying 'WELCOME TO 2048!' and instructions to use arrow keys to move tiles. The popup also features a 'X' close button in the top-right corner. Dismissing this popup will allow access to the main game board for gameplay."
+        },
+        {
+          "action": "left_click",
+          "coordinate": [
+            920,
+            72
+          ]
+        },
+        {
+          "action": "left_click",
+          "coordinate": [
+            920,
+            72
+          ],
+          "description": "The screen shows a 2048 game interface with a tutorial popup displaying 'WELCOME TO 2048!' and instructions to use arrow keys to move tiles. The popup also features a 'X' close button in the top-right corner. Dismissing this popup will allow access to the main game board for gameplay."
+        },
+        {
+          "action": "left_click",
+          "coordinate": [
+            920,
+            72
+          ],
+          "description": "The screen displays a 2048-style tile puzzle game interface with a tutorial popup instructing users to use arrow keys to move tiles. A 'X' close button is present in the top-right corner of the popup; dismissing this popup will expose the underlying game board for interaction."
+        },
+        {
+          "action": "left_click",
+          "coordinate": [
+            600,
+            100
+          ],
+          "description": "The screen shows a 2048-style tile puzzle game interface with a tutorial popup instructing users to use arrow keys to move tiles. Pressing the arrow keys will enable players to manipulate the tiles within the game board. Starting the game requires initiating tile movements via keyboard input."
+        }
+      ],
+      "score": 0,
+      "success": false
+    }
+  ],
+  "summary": {
+    "win_rate": 0.0,
+    "successes": 0,
+    "failures": 1,
+    "mean_steps": 8.0,
+    "mean_score": 0.0,
+    "max_score": 0,
+    "min_score": 0,
+    "all_scores": [
+      0
+    ]
+  }
+}

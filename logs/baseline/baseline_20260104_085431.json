@@ -1,0 +1,63 @@
+{
+  "timestamp": "2026-01-04T08:53:50.518898",
+  "num_episodes": 3,
+  "config": {
+    "model_name": "Qwen/Qwen3-VL-2B-Thinking",
+    "start_url": "https://projecteuler.net",
+    "target_url": "/sign_in",
+    "max_steps": 50
+  },
+  "episodes": [
+    {
+      "episode": 1,
+      "success": true,
+      "steps": 1,
+      "actions": [
+        {
+          "action": "left_click",
+          "coordinate": [
+            420,
+            69
+          ],
+          "description": "The page shows a website homepage with a navigation bar containing 'About', 'Archives', 'Recent', 'News', 'Register', and 'Sign In' links at the top. Clicking the 'Sign In' link will navigate to the login page."
+        }
+      ]
+    },
+    {
+      "episode": 2,
+      "success": true,
+      "steps": 1,
+      "actions": [
+        {
+          "action": "left_click",
+          "coordinate": [
+            415,
+            67
+          ],
+          "description": "The page shows a website homepage with a navigation bar containing 'About', 'Archives', 'Recent', 'News', 'Register', 'Sign In', and 'Sign Out' links at the top. Clicking the 'Sign In' link will navigate to the login page."
+        }
+      ]
+    },
+    {
+      "episode": 3,
+      "success": true,
+      "steps": 1,
+      "actions": [
+        {
+          "action": "left_click",
+          "coordinate": [
+            415,
+            67
+          ],
+          "description": "The page shows a website homepage with a navigation bar containing 'About', 'Archives', 'Recent', 'News', 'Register', 'Sign In', and 'Sign Out' links at the top. Clicking the 'Sign In' link will navigate to the login page."
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "win_rate": 1.0,
+    "successes": 3,
+    "failures": 0,
+    "mean_steps": 1.0
+  }
+}

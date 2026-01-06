@@ -1,0 +1,32 @@
+{
+  "timestamp": "2026-01-04T09:22:36.824838",
+  "task_name": "websudoku",
+  "num_episodes": 1,
+  "config": {
+    "model_name": "Qwen/Qwen3-VL-2B-Thinking",
+    "start_url": "https://websudoku.com",
+    "target_url": "N/A (VLM verifier)",
+    "max_steps": 10,
+    "vlm_verifier": true
+  },
+  "episodes": [
+    {
+      "episode": 1,
+      "success": false,
+      "steps": 1,
+      "actions": [
+        {
+          "action": "terminate",
+          "status": "failure",
+          "description": "Failed to parse action from model response. Raw output: I need to solve this Sudoku puzzle. Let me analyze what's visible:\n\n1. There's a 9x9 Sudoku grid displayed with some numbers already filled in\n2. The grid has empty cells that need to be filled with n"
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "win_rate": 0.0,
+    "successes": 0,
+    "failures": 1,
+    "mean_steps": 1.0
+  }
+}

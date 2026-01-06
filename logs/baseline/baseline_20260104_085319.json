@@ -1,0 +1,57 @@
+{
+  "timestamp": "2026-01-04T08:52:38.607687",
+  "num_episodes": 3,
+  "config": {
+    "model_name": "Qwen/Qwen3-VL-2B-Thinking",
+    "start_url": "https://projecteuler.net",
+    "target_url": "/sign_in",
+    "max_steps": 50
+  },
+  "episodes": [
+    {
+      "episode": 1,
+      "success": true,
+      "steps": 1,
+      "actions": [
+        {
+          "action": "left_click",
+          "coordinate": [
+            420,
+            69
+          ],
+          "description": "The page shows a website homepage with a navigation bar containing 'About', 'Archives', 'Recent', 'News', 'Register', and 'Sign In' links at the top. Clicking the 'Sign In' link will navigate to the login page."
+        }
+      ]
+    },
+    {
+      "episode": 2,
+      "success": false,
+      "steps": 1,
+      "actions": [
+        {
+          "action": "terminate",
+          "status": "failure",
+          "description": "Failed to parse action from model response. Raw output: I need to find the login or sign-in page on this Project Euler website. Looking at the navigation bar at the top of the page, I can see several menu items including \"About\", \"Archives\", \"Recent\", \"New"
+        }
+      ]
+    },
+    {
+      "episode": 3,
+      "success": false,
+      "steps": 1,
+      "actions": [
+        {
+          "action": "terminate",
+          "status": "failure",
+          "description": "Failed to parse action from model response. Raw output: I need to find the login or sign-in page on this Project Euler website. Looking at the navigation bar at the top of the page, I can see several menu items including \"About\", \"Archives\", \"Recent\", \"New"
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "win_rate": 0.3333333333333333,
+    "successes": 1,
+    "failures": 2,
+    "mean_steps": 1.0
+  }
+}

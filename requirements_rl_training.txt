@@ -1,0 +1,24 @@
+# RL Training Pipeline Dependencies
+
+# Core ML
+torch>=2.0
+transformers>=4.40
+
+# Browser automation
+playwright
+
+# Image processing
+Pillow
+
+# System monitoring
+psutil
+
+# Optional: Parameter-efficient fine-tuning
+# peft
+
+# Optional: Quantization
+# bitsandbytes
+
+# Optional: Logging
+# tensorboard
+# wandb

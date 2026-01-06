@@ -1,0 +1,198 @@
+{
+  "timestamp": "2026-01-04T08:38:38.510218",
+  "num_episodes": 10,
+  "config": {
+    "model_name": "Qwen/Qwen3-VL-2B-Thinking",
+    "start_url": "https://projecteuler.net",
+    "target_url": "/sign_in",
+    "max_steps": 50
+  },
+  "episodes": [
+    {
+      "episode": 1,
+      "success": false,
+      "steps": 3,
+      "actions": [
+        {
+          "action": "click",
+          "target": "Sign In"
+        },
+        {
+          "action": "register"
+        },
+        {
+          "action": "terminate",
+          "status": "failure"
+        }
+      ]
+    },
+    {
+      "episode": 2,
+      "success": false,
+      "steps": 3,
+      "actions": [
+        {
+          "action": "click",
+          "target": "Sign In"
+        },
+        {
+          "action": "register"
+        },
+        {
+          "action": "terminate",
+          "status": "failure"
+        }
+      ]
+    },
+    {
+      "episode": 3,
+      "success": false,
+      "steps": 3,
+      "actions": [
+        {
+          "action": "click",
+          "target": "Sign In"
+        },
+        {
+          "action": "register"
+        },
+        {
+          "action": "terminate",
+          "status": "failure"
+        }
+      ]
+    },
+    {
+      "episode": 4,
+      "success": false,
+      "steps": 3,
+      "actions": [
+        {
+          "action": "click",
+          "target": "Sign In"
+        },
+        {
+          "action": "register"
+        },
+        {
+          "action": "terminate",
+          "status": "failure"
+        }
+      ]
+    },
+    {
+      "episode": 5,
+      "success": false,
+      "steps": 3,
+      "actions": [
+        {
+          "action": "click",
+          "target": "Sign In"
+        },
+        {
+          "action": "register"
+        },
+        {
+          "action": "terminate",
+          "status": "failure"
+        }
+      ]
+    },
+    {
+      "episode": 6,
+      "success": false,
+      "steps": 3,
+      "actions": [
+        {
+          "action": "click",
+          "target": "Sign In"
+        },
+        {
+          "action": "register"
+        },
+        {
+          "action": "terminate",
+          "status": "failure"
+        }
+      ]
+    },
+    {
+      "episode": 7,
+      "success": false,
+      "steps": 3,
+      "actions": [
+        {
+          "action": "click",
+          "target": "Sign In"
+        },
+        {
+          "action": "register"
+        },
+        {
+          "action": "terminate",
+          "status": "failure"
+        }
+      ]
+    },
+    {
+      "episode": 8,
+      "success": false,
+      "steps": 3,
+      "actions": [
+        {
+          "action": "click",
+          "target": "Sign In"
+        },
+        {
+          "action": "register"
+        },
+        {
+          "action": "terminate",
+          "status": "failure"
+        }
+      ]
+    },
+    {
+      "episode": 9,
+      "success": false,
+      "steps": 3,
+      "actions": [
+        {
+          "action": "click",
+          "target": "Sign In"
+        },
+        {
+          "action": "register"
+        },
+        {
+          "action": "terminate",
+          "status": "failure"
+        }
+      ]
+    },
+    {
+      "episode": 10,
+      "success": false,
+      "steps": 3,
+      "actions": [
+        {
+          "action": "click",
+          "target": "Sign In"
+        },
+        {
+          "action": "register"
+        },
+        {
+          "action": "terminate",
+          "status": "failure"
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "win_rate": 0.0,
+    "successes": 0,
+    "failures": 10,
+    "mean_steps": 3.0
+  }
+}

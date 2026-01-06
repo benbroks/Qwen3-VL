@@ -1,0 +1,112 @@
+{
+  "timestamp": "2026-01-04T10:39:17.522093",
+  "task_name": "game_2048",
+  "num_episodes": 1,
+  "config": {
+    "model_name": "Qwen/Qwen3-VL-2B-Thinking",
+    "start_url": "https://play2048.co",
+    "max_steps": 10,
+    "scoring_task": true
+  },
+  "episodes": [
+    {
+      "episode": 1,
+      "steps": 10,
+      "actions": [
+        {
+          "action": "key",
+          "keys": [
+            "ArrowRight"
+          ],
+          "description": "Moving the '4' tile to the right to prepare for potential combination with neighboring tiles"
+        },
+        {
+          "action": "left_click",
+          "coordinate": [
+            879,
+            605
+          ],
+          "description": "Moving the '4' tile to the right to align it properly for possible combination with adjacent tiles"
+        },
+        {
+          "action": "left_click",
+          "coordinate": [
+            879,
+            605
+          ],
+          "description": "Continuing the process of strategically placing tiles to build larger numbers; moving the '4' tile upward to facilitate better placement for potential combinations"
+        },
+        {
+          "action": "left_click",
+          "coordinate": [
+            879,
+            605
+          ],
+          "description": "Moving the '4' tile to the right to maintain proper alignment for potential combination with adjacent tiles"
+        },
+        {
+          "action": "left_click",
+          "coordinate": [
+            879,
+            605
+          ],
+          "description": "Moving the '4' tile downward to allow space for potential connections between tiles and improve overall arrangement"
+        },
+        {
+          "action": "left_click",
+          "coordinate": [
+            879,
+            605
+          ],
+          "description": "Moving the '4' tile downward to create space for potential connection with adjacent tiles and enhance gameplay strategy"
+        },
+        {
+          "action": "left_click",
+          "coordinate": [
+            879,
+            605
+          ],
+          "description": "Moving the '4' tile to adjust its position for better spatial relationships with surrounding tiles to optimize gameplay progression"
+        },
+        {
+          "action": "left_click",
+          "coordinate": [
+            879,
+            605
+          ],
+          "description": "Moving the '4' tile downward to create space for potential connections between tiles and enhance gameplay strategy"
+        },
+        {
+          "action": "left_click",
+          "coordinate": [
+            879,
+            605
+          ],
+          "description": "Moving the '4' tile upward to create space for potential connections with adjacent tiles while maintaining optimal placement for future moves"
+        },
+        {
+          "action": "left_click",
+          "coordinate": [
+            879,
+            605
+          ],
+          "description": "Moving the '4' tile upward to create additional space for potential connections with adjacent tiles while optimizing the current arrangement"
+        }
+      ],
+      "score": 0,
+      "success": false
+    }
+  ],
+  "summary": {
+    "win_rate": 0.0,
+    "successes": 0,
+    "failures": 1,
+    "mean_steps": 10.0,
+    "mean_score": 0.0,
+    "max_score": 0,
+    "min_score": 0,
+    "all_scores": [
+      0
+    ]
+  }
+}

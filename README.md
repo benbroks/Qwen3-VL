@@ -1164,6 +1164,137 @@ export out_seq_length=40960
 ```
 
 
+## RL Training Pipeline
+
+An on-policy reinforcement learning training harness for Qwen3-VL that enables the model to learn web browsing and navigation tasks through interaction with a browser environment. The system collects rollouts, computes rewards based on task success/failure, and trains the model using the REINFORCE algorithm.
+
+### Architecture
+
+```
+rl_training/
+├── config.py          # Hyperparameters, paths, flags
+├── prompts.py         # System prompt and action schema
+├── environment.py     # Browser env wrapper (Playwright)
+├── agent.py           # Model inference, action parsing, log-prob extraction
+├── verifier.py        # Task success/failure verification
+├── rollout_buffer.py  # In-memory storage for trajectories
+└── train.py           # Main REINFORCE training loop
+
+scripts/
+└── baseline_eval.py   # Zero-shot evaluation (run before training)
+```
+
+### Environment Setup
+
+Create and activate a virtual environment:
+
+```bash
+# Create venv
+python3 -m venv .venv
+
+# Activate (macOS/Linux)
+source .venv/bin/activate
+
+# Activate (Windows)
+# .venv\Scripts\activate
+```
+
+Install dependencies:
+
+```bash
+# Core dependencies
+pip install torch>=2.0 transformers>=4.57 Pillow psutil
+
+# Browser automation
+pip install playwright
+playwright install chromium
+
+# Optional: For LoRA/QLoRA fine-tuning
+# pip install peft
+
+# Optional: For quantization
+# pip install bitsandbytes
+
+# Optional: For logging
+# pip install tensorboard wandb
+```
+
+Or install from the requirements file:
+
+```bash
+pip install -r requirements_rl_training.txt
+playwright install chromium
+```
+
+### Quick Start
+
+**1. Run baseline evaluation** (before training to establish zero-shot performance):
+
+```bash
+python scripts/baseline_eval.py --num-episodes 10
+```
+
+This measures the untrained model's success rate on the MVP task (navigating from projecteuler.net to the login page).
+
+**2. Start training**:
+
+```bash
+python -m rl_training.train --num-envs 2 --max-iterations 100
+```
+
+**3. Resume from checkpoint**:
+
+```bash
+python -m rl_training.train --resume checkpoints/checkpoint_000050.pt
+```
+
+### Configuration
+
+Default settings use `Qwen/Qwen3-VL-2B-Thinking` and are configured for Apple Silicon (MPS). For NVIDIA GPUs, modify `rl_training/config.py`:
+
+```python
+# Apple Silicon (default)
+model_name: str = "Qwen/Qwen3-VL-2B-Thinking"
+dtype: str = "float16"
+device_map: str = "mps"
+
+# NVIDIA GPU
+dtype: str = "bfloat16"
+device_map: str = "auto"  # or "cuda"
+```
+
+### MVP Benchmark
+
+**Task**: Starting from projecteuler.net homepage, click the login/sign-in button.
+
+- Start URL: `https://projecteuler.net`
+- Goal: Navigate to the login page (`/sign_in`)
+- Success criteria: Model achieves measurable improvement over baseline zero-shot win rate
+
+### CLI Options
+
+```bash
+# Training
+python -m rl_training.train \
+    --num-envs 2 \           # Parallel browser instances (max 4)
+    --max-iterations 1000 \  # Training iterations
+    --learning-rate 1e-5 \   # Learning rate
+    --headless               # Run browser without GUI
+
+# Evaluation
+python scripts/baseline_eval.py \
+    --num-episodes 10 \      # Episodes to evaluate
+    --max-steps 50 \         # Max steps per episode
+    --headless               # Run browser without GUI
+```
+
+### References
+
+- **REINFORCE algorithm**: [Sutton & Barto Ch. 13](http://incompleteideas.net/book/RLbook2020.pdf), [Spinning Up Policy Gradient](https://spinningup.openai.com/en/latest/algorithms/vpg.html)
+- **Browser automation**: Ported from [Qwen3-ComputerUse](https://github.com/benbroks/Qwen3-ComputerUse)
+
+---
+
 ## 🐳 Docker
 
 To simplify the deploy process, we provide docker images with pre-build environments: [qwenllm/qwenvl](https://hub.docker.com/r/qwenllm/qwenvl). You only need to install the driver and download model files to launch demos.

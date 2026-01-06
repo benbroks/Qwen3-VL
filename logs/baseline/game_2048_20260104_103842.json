@@ -1,0 +1,103 @@
+{
+  "timestamp": "2026-01-04T10:34:01.606230",
+  "task_name": "game_2048",
+  "num_episodes": 1,
+  "config": {
+    "model_name": "Qwen/Qwen3-VL-2B-Thinking",
+    "start_url": "https://play2048.co",
+    "max_steps": 10,
+    "scoring_task": true
+  },
+  "episodes": [
+    {
+      "episode": 1,
+      "steps": 10,
+      "actions": [
+        {
+          "action": "key",
+          "keys": [
+            "ArrowDown"
+          ],
+          "description": "Pressing Arrow Down initiates the game flow by shifting tiles downward, allowing more room for merging smaller '2' tiles into larger combinations."
+        },
+        {
+          "action": "left_click",
+          "coordinate": [
+            926,
+            57
+          ],
+          "description": "Clicking the \"New Game\" button creates a fresh instance of the 2048 puzzle game, resetting the board to its initial configuration for continued play."
+        },
+        {
+          "action": "left_click",
+          "coordinate": [
+            500,
+            530
+          ],
+          "description": "Clicking \"Start New Game\" confirms the initiation of a fresh game session, clearing any progress and returning to the main menu state ready for new tile placement attempts."
+        },
+        {
+          "action": "left_click",
+          "coordinate": [
+            850,
+            235
+          ],
+          "description": "Clicking on the '2' tile located in the upper-right section of the grid allows the player to perform a vertical move upward, positioning it correctly for future merging operations while maintaining strategic alignment during gameplay."
+        },
+        {
+          "action": "left_click",
+          "coordinate": [
+            750,
+            57
+          ],
+          "description": "Clicking the \"Play Tutorial\" button activates the game's introductory guide, providing instructions on basic movement strategies and tile manipulation required for successful gameplay."
+        },
+        {
+          "action": "key",
+          "keys": [
+            "Up"
+          ]
+        },
+        {
+          "action": "key",
+          "keys": [
+            "up"
+          ],
+          "description": "Pressing the Up Arrow key aligns the two adjacent '2' tiles vertically to prepare for their merger according to the game rules displayed in the tutorial prompt."
+        },
+        {
+          "action": "key",
+          "keys": [
+            "down"
+          ]
+        },
+        {
+          "action": "key",
+          "keys": [
+            "down"
+          ]
+        },
+        {
+          "action": "key",
+          "keys": [
+            "down"
+          ]
+        }
+      ],
+      "score": 0,
+      "success": false
+    }
+  ],
+  "summary": {
+    "win_rate": 0.0,
+    "successes": 0,
+    "failures": 1,
+    "mean_steps": 10.0,
+    "mean_score": 0.0,
+    "max_score": 0,
+    "min_score": 0,
+    "all_scores": [
+      0
+    ]
+  }
+}
